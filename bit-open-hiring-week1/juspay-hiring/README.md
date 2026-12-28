@@ -6,7 +6,6 @@ BIT Open Hiring Challenges (Week 1 practice).
 - Python: verified (`Python 3.15.2`)
 - Git: verified (`git version 2.56.1`)
 - Linux CLI: verified
-- Jupyter: checked (not found in default PATH here, scripts run with `python3`)
 
 ## Files
 - `baseline_results.md` - quick baseline check notes

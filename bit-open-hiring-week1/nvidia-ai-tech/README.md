@@ -6,7 +6,6 @@ BIT Open Hiring Challenges (Week 1 basics).
 - Python: verified (`Python 3.15.2`)
 - Git: verified (`git version 2.56.1`)
 - Linux CLI: verified
-- Jupyter: checked (not found in default PATH here, using `python3` in terminal for now)
 
 ## What Was Practiced
 - `week1_basics/vars_io.py` - variables, user input, type casting, arithmetic, basic formatting
