@@ -1,0 +1,15 @@
+linux cli practice notes - week 1
+
+commands tried:
+- pwd : shows current folder path
+- ls -la : lists all files including hidden ones and permissions
+- cd / mkdir : move into folders and create new ones
+- touch / cat : make empty file and view file contents
+- cp / mv / rm : copy, move/rename, delete files
+- grep : search text inside files
+- chmod : check/change file permissions
+- python3 --version and git --version : check installed tool versions
+
+notes:
+- need to be careful with rm because there is no recycle bin
+- ls -la is useful to see rwx permissions clearly for cybersec basics

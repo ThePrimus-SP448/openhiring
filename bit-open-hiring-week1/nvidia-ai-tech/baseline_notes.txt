@@ -1,0 +1,12 @@
+week 1 baseline check - nvidia ai tech
+date: 2026-12-28
+
+python3 --version -> Python 3.15.2 (ok)
+git --version -> git version 2.56.1 (ok)
+linux cli -> basic commands working (ok)
+jupyter -> checked with which jupyter, not in default PATH on this setup so running scripts directly with python3
+
+done for week 1:
+- made week1_basics folder
+- practiced variables, input/output, and basic math in vars_io.py
+- practiced 5 conditional and loop problems in conditionals_loops.py

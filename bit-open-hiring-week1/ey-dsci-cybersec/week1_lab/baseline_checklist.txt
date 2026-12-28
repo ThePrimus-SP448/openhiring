@@ -1,0 +1,7 @@
+EY DSCI Cybersec - Week 1 Baseline Checklist
+
+[x] Python checked (Python 3.15.2)
+[x] Git checked (git version 2.56.1)
+[x] Linux CLI checked (basic file and folder commands work)
+[ ] Jupyter in default PATH (checked, not found here - using python3 CLI for week 1)
+[x] Basic CLI practice notes written
